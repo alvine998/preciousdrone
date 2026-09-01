@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* smooth selection */
+::selection { background: #0ea5e9; color: #fff; }
+
+/* reveal helpers for GSAP fallback */
+.reveal { opacity: 0; transform: translateY(28px); }
